@@ -177,6 +177,7 @@ Items marked with ⭐ are authored or maintained by the curator of this list.
 - [Test Automation University](https://testautomationu.applitools.com/) - Free courses on all aspects of test automation.
 - [Ministry of Testing](https://www.ministryoftesting.com/) - Community and learning hub for testers.
 - [roadmap.sh/qa](https://roadmap.sh/qa) - QA Engineer roadmap.
+- [SDETdojo](https://sdetdojo.in/tools.html) - Free no-login browser tools for QA/SDET engineers (SQLite WASM SQL sandbox, JSON diff & assertion generator, local JWT decoder, cron builder, flaky bug hunt, 14 public APIs) plus a 90-day SDET interview roadmap.
 
 ---
 
