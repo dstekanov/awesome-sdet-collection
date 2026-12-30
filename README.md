@@ -117,6 +117,7 @@ Items marked with ⭐ are authored or maintained by the curator of this list.
 - [WireMock](https://github.com/wiremock/wiremock) - Flexible API mocking tool for testing.
 - [Mockoon](https://github.com/mockoon/mockoon) - Easy and fast mock servers, desktop and CLI.
 - [json-server](https://github.com/typicode/json-server) - Full fake REST API with zero coding.
+- [FakeXLab](https://fakexlab.com/test-data-generator/) - Free fake data generator for QA testing with 51 countries, bulk CSV/JSON downloads, and a free API.
 - [Testcontainers](https://github.com/testcontainers/testcontainers-java) - Lightweight, throwaway instances of common databases and services via Docker.
 
 ---
